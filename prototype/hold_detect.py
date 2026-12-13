@@ -42,11 +42,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-# Arrow key codes from cv2.waitKeyEx: (Windows, Linux)
-KEYS_LEFT = {2424832, 65361}
-KEYS_UP = {2490368, 65362}
-KEYS_RIGHT = {2555904, 65363}
-KEYS_DOWN = {2621440, 65364}
+from keys import KEYS_LEFT, KEYS_UP, KEYS_RIGHT, KEYS_DOWN     # arrow key codes (Windows + Linux)
 
 CONTROLS_WINDOW = "SendIt controls"
 VIEW_WINDOW = "SendIt view"
